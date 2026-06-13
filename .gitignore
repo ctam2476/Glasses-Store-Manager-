@@ -1,0 +1,49 @@
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio files
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.sln
+
+# .NET files
+project.lock.json
+project.assets.json
+*.nuget.props
+*.nuget.targets
+.nupkg
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+
+# Rider
+.idea/
+
+# macOS
+.DS_Store
+
+# Scratch / specific files
+*.rar
+check_db.ps1
+check_columns.ps1
+check_sp.ps1
